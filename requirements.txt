@@ -1,0 +1,5 @@
+streamlit==1.32.2
+plotly==5.20.0
+numpy==1.26.4
+skyfield==1.49
+filterpy==1.4.5
